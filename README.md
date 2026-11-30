@@ -3,6 +3,9 @@
 Assessment platform for teachers: upload course material, build a knowledge graph, generate
 grounded exam questions, assemble papers against MSE/SEE patterns, run timed exams, grade, and analyse.
 
+**Live demo:** https://synapset-336264167210.asia-south1.run.app
+(free hosting: the first load after idle can take ~30 seconds, data resets on restart, and code questions are disabled)
+
 ## Features
 - **Ingestion:** PDF/DOCX/PPTX/TXT -> Gemini topic extraction -> per-subject knowledge graph (PageRank) + ChromaDB vector index.
 - **Question generation:** Graph-RAG with Gemini: retrieved syllabus text plus graph relations. 7 question types, including coding questions auto-checked in a sandbox. Teacher-written questions are classified by AI.
